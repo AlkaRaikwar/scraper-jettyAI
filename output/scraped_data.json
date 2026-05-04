@@ -1,0 +1,113 @@
+[
+    {
+        "source_url": "https://blog.python.org/",
+        "source_type": "blog",
+        "author": "Python Software Foundation",
+        "published_date": "April 8, 2026",
+        "content": "News & updates from thePython core team Rust for CPython project status update April 2026 A final alpha and two bug fixes are awaiting your upgrade. A look at Python's JIT in 3.15a7. The penultimate 3.15 alpha is out! An analysis of the growth of CPython's codebase from its first commits to the present day Python Releases For Your Security!New security releases for 3.10, 3.11 and 3.12 are now available. Python Insider now lives at blog.python.org, backed by a Git repository. All 307 posts from the Blogger era have been migrated, and old URLs redirect automatically. The Python Security Response Team now has an approved public governance document (PEP 811) and is welcoming new members. This is an early developer preview of Python 3.15 www.python.org/downloads/release/python-3150a6/ Major new features of the 3.15 series, compared to 3.14 Pyt... The official blog of the Python core development team. News about releases, features, and the community. © 2026 Python Software Foundation",
+        "language": "en",
+        "region": "Global",
+        "valid": true,
+        "content_chunks": [
+            "News & updates from thePython core team Rust for CPython project status update April 2026 A final alpha and two bug fixes are awaiting your upgrade. A look at Python's JIT in 3.15a7. The penultimate 3.15 alpha is out! An analysis of the growth of CPython's codebase from its first commits to the present day Python Releases For Your Security!New security releases for 3.10, 3.11 and 3.12 are now available. Python Insider now lives at blog.python.org, backed by a Git repository. All 307 posts from the Blogger era have been migrated, and old URLs redirect automatically. The Python Security Response Team now has an approved public governance document (PEP 811) and is welcoming new members. This is an early developer preview of Python 3.15 www.python.org/downloads/release/python-3150a6/ Major new features of the 3.15 series, compared to 3.14 Pyt... The official blog of the Python core development team. News about releases, features, and the community. © 2026 Python Software Foundation"
+        ],
+        "topic_tags": [
+            "AI",
+            "Technology"
+        ],
+        "trust_score": 0.62
+    },
+    {
+        "source_url": "https://realpython.com/",
+        "source_type": "blog",
+        "author": "Real Python",
+        "published_date": "2026-05-04",
+        "content": "AI coding agents come in four types: IDE, terminal, PR, and cloud. Learn how each workflow fits into modern Python development. Apr 29, 2026intermediateai 🔒 No spam. Unsubscribe any time. Apr 28, 2026intermediatestdlibtesting Apr 27, 2026basicsbest-practicespython Apr 22, 2026intermediatedata-sciencedata-viz Apr 21, 2026intermediateaiapi Apr 20, 2026intermediateaitools Apr 14, 2026advancedaidatabasesdata-sciencemachine-learning Apr 13, 2026intermediateaitools Apr 07, 2026intermediatetools Apr 01, 2026intermediatebest-practicespython Mar 31, 2026basicsbest-practicesdevops Mar 30, 2026intermediateaitools Mar 24, 2026intermediateapidatabasesweb-dev",
+        "language": "en",
+        "region": "Global",
+        "valid": true,
+        "content_chunks": [
+            "AI coding agents come in four types: IDE, terminal, PR, and cloud. Learn how each workflow fits into modern Python development. Apr 29, 2026intermediateai 🔒 No spam. Unsubscribe any time. Apr 28, 2026intermediatestdlibtesting Apr 27, 2026basicsbest-practicespython Apr 22, 2026intermediatedata-sciencedata-viz Apr 21, 2026intermediateaiapi Apr 20, 2026intermediateaitools Apr 14, 2026advancedaidatabasesdata-sciencemachine-learning Apr 13, 2026intermediateaitools Apr 07, 2026intermediatetools Apr 01, 2026intermediatebest-practicespython Mar 31, 2026basicsbest-practicesdevops Mar 30, 2026intermediateaitools Mar 24, 2026intermediateapidatabasesweb-dev"
+        ],
+        "topic_tags": [
+            "AI",
+            "Technology"
+        ],
+        "trust_score": 0.42
+    },
+    {
+        "source_url": "https://towardsdatascience.com/",
+        "source_type": "blog",
+        "author": "Tech Writer",
+        "published_date": "May 4",
+        "content": "Publish AI, ML & data-science insights to a global community of data professionals. AI tools speed up IoT development — but closer to the hardware, the same code… A review of the Cross-Stage Partial Network paper  —  and a from-scratch PyTorch implementation Why reasoning models dramatically increase token usage, latency, and infrastructure costs in production systems A practitioner’s decision framework for Ridge, Lasso, and ElasticNet based on three quantities you can… One scale parameter determines accuracy in rotation-based vector quantization. What people actually look for when hiring juniors that stand out. A data quality case study from English local elections on categorical normalisation, metric validation, and… The first database built for AI Agents Or why what appears powerful can be methodologically fragile How to make decisions when your spreadsheet is lying about the future Caching, lazy-loading, routing, compaction, and more Using autoresearch to optimise marketing campaigns under budget constraints What does correlation tells us? Blast-radius control tells you how much to break. Intent tells you what breaking it will… Sabrine Bendimerad on why flexibility is a crucial data science skill, the risks of outsourcing… Why learn 8 scripts when you can learn 256 bytes? How does decision-gravity dictate this gap? A local, zero-cost project that cleans, structures, and summarizes your reading automatically Turning free-to-use data into a hypothesis-ready dataset Authors can now benefit from updated earning tiers and a higher article cap Sorting through the good, bad, and ambiguous aspects of vibe coding A deep dive into how Apache Flink works, why it exists, and learning it while… NaNs don’t crash your training — they quietly destroy it. After losing hours to a… A simulation of how a single forecast change moves through five planning teams, and why… We have the document clusters, and it’s time to unlock their true potential! Let’s explore… Learn how Propensity Score Matching uncovers true causality in observational data. By finding “statistical twins,”… Your home for data science and Al. The world’s leading publication for\n\t\t\t\tdata science, data analytics, data engineering, machine learning, and\n\t\t\t\tartificial intelligence professionals.",
+        "language": "en",
+        "region": "Global",
+        "valid": true,
+        "content_chunks": [
+            "Publish AI, ML & data-science insights to a global community of data professionals. AI tools speed up IoT development — but closer to the hardware, the same code… A review of the Cross-Stage Partial Network paper  —  and a from-scratch PyTorch implementation Why reasoning models dramatically increase token usage, latency, and infrastructure costs in production systems A practitioner’s decision framework for Ridge, Lasso, and ElasticNet based on three quantities you can… One scale parameter determines accuracy in rotation-based vector quantization. What people actually look for when hiring juniors that stand out. A data quality case study from English local elections on categorical normalisation, metric validation, and… The first database built for AI Agents Or why what appears powerful can be methodologically fragile How to make decisions when your spreadsheet is lying about the future Caching, lazy-loading, routing, compaction, and more Using autoresearch to optimise marketing campaig",
+            "ns under budget constraints What does correlation tells us? Blast-radius control tells you how much to break. Intent tells you what breaking it will… Sabrine Bendimerad on why flexibility is a crucial data science skill, the risks of outsourcing… Why learn 8 scripts when you can learn 256 bytes? How does decision-gravity dictate this gap? A local, zero-cost project that cleans, structures, and summarizes your reading automatically Turning free-to-use data into a hypothesis-ready dataset Authors can now benefit from updated earning tiers and a higher article cap Sorting through the good, bad, and ambiguous aspects of vibe coding A deep dive into how Apache Flink works, why it exists, and learning it while… NaNs don’t crash your training — they quietly destroy it. After losing hours to a… A simulation of how a single forecast change moves through five planning teams, and why… We have the document clusters, and it’s time to unlock their true potential! Let’s explore… Learn how Propensity ",
+            "Score Matching uncovers true causality in observational data. By finding “statistical twins,”… Your home for data science and Al. The world’s leading publication for",
+            "data science, data analytics, data engineering, machine learning, and artificial intelligence professionals."
+        ],
+        "topic_tags": [
+            "AI",
+            "Entertainment",
+            "Technology",
+            "Health & Science"
+        ],
+        "trust_score": 0.29
+    },
+    {
+        "source_url": "https://www.youtube.com/watch?v=3JZ_D3ELwOQ",
+        "source_type": "youtube",
+        "author": "Ray William Johnson",
+        "published_date": "2014-02-11T18:49:55-08:00",
+        "content": "Follow me on Instagram:https://www.instagram.com/raywilliamjohnson/MY TWITTER: https://twitter.com/RayWJ MY FACEBOOK: http://www.facebook.com/raywilliamjohns...",
+        "language": "en",
+        "region": "Global",
+        "valid": true,
+        "content_chunks": [
+            "Follow me on Instagram:https://www.instagram.com/raywilliamjohnson/MY TWITTER: https://twitter.com/RayWJ MY FACEBOOK: http://www.facebook.com/raywilliamjohns..."
+        ],
+        "topic_tags": [
+            "General"
+        ],
+        "trust_score": 0.4
+    },
+    {
+        "source_url": "https://www.youtube.com/watch?v=kqtD5dpn9C8",
+        "source_type": "youtube",
+        "author": "Programming with Mosh",
+        "published_date": "2020-09-16T06:00:20-07:00",
+        "content": "Learn Python basics in just 1 hour! Perfect for beginners interested in AI and coding. ⚡ Plus, get 6 months of PyCharm FREE with the coupon in the descriptio...",
+        "language": "en",
+        "region": "Global",
+        "valid": true,
+        "content_chunks": [
+            "Learn Python basics in just 1 hour! Perfect for beginners interested in AI and coding. ⚡ Plus, get 6 months of PyCharm FREE with the coupon in the descriptio..."
+        ],
+        "topic_tags": [
+            "AI",
+            "Technology"
+        ],
+        "trust_score": 0.4
+    },
+    {
+        "source_url": "https://pubmed.ncbi.nlm.nih.gov/32705944/",
+        "source_type": "pubmed",
+        "author": "Medical Researcher",
+        "published_date": "2020",
+        "content": "Abstract not found",
+        "language": "en",
+        "region": "Global",
+        "valid": true,
+        "content_chunks": [
+            "Abstract not found"
+        ],
+        "topic_tags": [
+            "General"
+        ],
+        "trust_score": 0.86
+    }
+]
